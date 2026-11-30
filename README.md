@@ -1,16 +1,33 @@
-## Hi there 👋
+## Hi, I'm Ethan (Hoang Anh) Nguyen 👋
 
-<!--
-**ethanhanguyen/ethanhanguyen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ph.D. in Computer Vision · 10+ years production ML · founder of
+[Speed AI](https://speedaitech.com) — cost-efficient LLM systems for real businesses.
 
-Here are some ideas to get you started:
+**What I build:**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🏗️ **[agent-foundation](https://github.com/ethanhanguyen/agent-foundation)** —
+  production scaffold for multi-agent systems: MCP integrations, typed tools,
+  OTel/Langfuse observability, approval gates, fail-fast validation, 41 offline tests
+- 🔥 **[burnwatch](https://github.com/ethanhanguyen/burnwatch)** — Go CLI that audits
+  AI-agent spend and pinpoints waste (cost outliers, cache misses, subagent overhead).
+  Self-calibrating, offline, ships via Homebrew + goreleaser
+- 📣 **[agent-marketing-engine](https://github.com/ethanhanguyen/agent-marketing-engine)** —
+  agentic marketing pipeline: market intel → strategy → human-approved gates →
+  weekly content engine → analytics, with Pydantic contracts at every boundary
+
+**Background:** autonomous-driving perception (Lucid, Aeva, Airspace) —
+C++/CUDA/TensorRT inference, 50ms → 25ms latency. Ph.D. Université de Montréal, 2 US patents.
+
+**Currently:** open to Senior/Staff ML Engineering roles — LLM systems & inference
+optimization. 📍 Santa Clara, CA
+
+**Reach me:** ethan.hanguyen@gmail.com · [LinkedIn](https://linkedin.com/in/hoanganh-nguyen)
+
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/-Go-00ADD8?logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/-C%2B%2B-00599C?logo=cplusplus&logoColor=white)
+![CUDA](https://img.shields.io/badge/-CUDA-76B900?logo=nvidia&logoColor=white)
+![CrewAI](https://img.shields.io/badge/-CrewAI-FF4F00?logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
