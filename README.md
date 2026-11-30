@@ -19,7 +19,7 @@ Ph.D. in Computer Vision · 10+ years production ML · founder of
   weekly content engine → analytics, with Pydantic contracts at every boundary
 
 **Background:** autonomous-driving perception (Lucid, Aeva, Airspace) —
-C++/CUDA/TensorRT inference, 50ms → 25ms latency. Ph.D. Université de Montréal, 2 US patents.
+C++/CUDA/TensorRT inference. Ph.D. Université de Montréal, 2 US patents.
 
 **Currently:** open to Senior/Staff ML Engineering roles — LLM systems & inference
 optimization. 📍 Santa Clara, CA
