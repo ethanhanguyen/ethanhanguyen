@@ -5,6 +5,9 @@ Ph.D. in Computer Vision · 10+ years production ML · founder of
 
 **What I build:**
 
+- 🧪 **[rag-with-regression-suite](https://github.com/ethanhanguyen/rag-with-regression-suite)** —
+  RAG with a regression suite: structural chunking, hybrid retrieval (BM25+dense RRF),
+  query caching, and a golden-set eval gate (hit@k, MRR) that fails CI when retrieval regresses
 - 🏗️ **[agent-foundation](https://github.com/ethanhanguyen/agent-foundation)** —
   production scaffold for multi-agent systems: MCP integrations, typed tools,
   OTel/Langfuse observability, approval gates, fail-fast validation, 41 offline tests
