@@ -5,6 +5,8 @@ Ph.D. in Computer Vision · 10+ years production ML · founder of
 
 **What I build:**
 
+*Start here — each README has an offline quick start (no API key needed):*
+
 - 🧪 **[rag-with-regression-suite](https://github.com/ethanhanguyen/rag-with-regression-suite)** —
   RAG with a regression suite: structural chunking, hybrid retrieval (BM25+dense RRF),
   query caching, and a golden-set eval gate (hit@k, MRR) that fails CI when retrieval regresses
@@ -15,14 +17,14 @@ Ph.D. in Computer Vision · 10+ years production ML · founder of
   AI-agent spend and pinpoints waste (cost outliers, cache misses, subagent overhead).
   Self-calibrating, offline, ships via Homebrew + goreleaser
 - 📣 **[agent-marketing-engine](https://github.com/ethanhanguyen/agent-marketing-engine)** —
-  agentic marketing pipeline: market intel → strategy → human-approved gates →
+  a real product built on agent-foundation: market intel → strategy → human-approved gates →
   weekly content engine → analytics, with Pydantic contracts at every boundary
 
 **Background:** autonomous-driving perception (Lucid, Aeva, Airspace) —
 C++/CUDA/TensorRT inference. Ph.D. Université de Montréal, 2 US patents.
 
-**Currently:** open to Senior/Staff ML Engineering roles — LLM systems & inference
-optimization. 📍 Santa Clara, CA
+**Currently:** open to AI Engineer / ML Engineering roles — LLM systems, RAG,
+agents, and evaluation. 📍 Santa Clara, CA
 
 **Reach me:** ethan.hanguyen@gmail.com · [LinkedIn](https://linkedin.com/in/hoanganh-nguyen)
 
