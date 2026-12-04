@@ -7,6 +7,9 @@ Ph.D. in Computer Vision · 10+ years production ML · founder of
 
 *Start here — each README has an offline quick start (no API key needed):*
 
+- ⚙️ **[speedai](https://github.com/ethanhanguyen/speedai)** — the agent operations platform:
+  durable checkpointed runs, full audit/replay, human approval gateway with SLAs,
+  quality monitoring, cost controls — the 80% of every agent project, done once
 - 🧪 **[rag-with-regression-suite](https://github.com/ethanhanguyen/rag-with-regression-suite)** —
   RAG with a regression suite: structural chunking, hybrid retrieval (BM25+dense RRF),
   query caching, and a golden-set eval gate (hit@k, MRR) that fails CI when retrieval regresses
