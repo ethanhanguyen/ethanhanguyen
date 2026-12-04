@@ -3,33 +3,36 @@
 Ph.D. in Computer Vision · 10+ years production ML · founder of
 [Speed AI](https://speedaitech.com) — cost-efficient LLM systems for real businesses.
 
-**What I build:**
+The thread through everything I build: the unglamorous 80% of AI systems —
+**evaluation gates, observability, human approval, cost control** — the parts
+that make agents trustworthy outside a demo.
 
-*Start here — each README has an offline quick start (no API key needed):*
+### Featured projects
 
-- ⚙️ **[speedai](https://github.com/ethanhanguyen/speedai)** — the agent operations platform:
-  durable checkpointed runs, full audit/replay, human approval gateway with SLAs,
-  quality monitoring, cost controls — the 80% of every agent project, done once
-- 🧪 **[rag-with-regression-suite](https://github.com/ethanhanguyen/rag-with-regression-suite)** —
-  RAG with a regression suite: structural chunking, hybrid retrieval (BM25+dense RRF),
-  query caching, and a golden-set eval gate (hit@k, MRR) that fails CI when retrieval regresses
-- 🏗️ **[agent-foundation](https://github.com/ethanhanguyen/agent-foundation)** —
-  production scaffold for multi-agent systems: MCP integrations, typed tools,
-  OTel/Langfuse observability, approval gates, fail-fast validation, 45 offline tests
-- 🔥 **[burnwatch](https://github.com/ethanhanguyen/burnwatch)** — Go CLI that audits
-  AI-agent spend and pinpoints waste (cost outliers, cache misses, subagent overhead).
-  Self-calibrating, offline, ships via Homebrew + goreleaser
-- 📣 **[agent-marketing-engine](https://github.com/ethanhanguyen/agent-marketing-engine)** —
-  a real product built on agent-foundation: market intel → strategy → human-approved gates →
-  weekly content engine → analytics, with Pydantic contracts at every boundary
+| | Project | One-liner | Stack |
+|---|---|---|---|
+| 🚀 | [**speedai**](https://github.com/ethanhanguyen/speedai) | Agent operations platform — durable checkpointed runs, audit/replay, human approval gateway, quality monitoring, cost controls | TypeScript |
+| 🧪 | [**rag-with-regression-suite**](https://github.com/ethanhanguyen/rag-with-regression-suite) | RAG where retrieval quality is a test, not a vibe — hybrid BM25+dense (RRF), golden-set eval gate that fails CI on regression | Python |
+| 🏗️ | [**agent-foundation**](https://github.com/ethanhanguyen/agent-foundation) | Production CrewAI scaffold — typed tools, MCP, OTel/Langfuse, runtime governance (budgets, loop detection, circuit breakers), resumable flows | Python |
+| 🔥 | [**burnwatch**](https://github.com/ethanhanguyen/burnwatch) | Go CLI that audits AI-agent spend — pinpoints sessions and behaviors burning money without delivering value. Offline, zero-config, on Homebrew | Go |
+| 📣 | [**agent-marketing-engine**](https://github.com/ethanhanguyen/agent-marketing-engine) | Real product on agent-foundation — market intel → strategy → human-approved gates → weekly content → analytics | Python |
+| 🎓 | [**agent-teaching-skills**](https://github.com/ethanhanguyen/agent-teaching-skills) | 7 agent skills that turn any topic into a verified training system — chapters, labs, figures, slides, audio, drills | Claude Code / OpenCode / Codex |
 
-**Background:** autonomous-driving perception (Lucid, Aeva, Airspace) —
-C++/CUDA/TensorRT inference. Ph.D. Université de Montréal, 2 US patents.
+*Every repo ships an offline quick start — no API key needed to run it.*
 
-**Currently:** open to AI Engineer / ML Engineering roles — LLM systems, RAG,
-agents, and evaluation. 📍 Santa Clara, CA
+### Background
 
-**Reach me:** ethan.hanguyen@gmail.com · [LinkedIn](https://linkedin.com/in/hoanganh-nguyen)
+Autonomous-driving perception at Lucid, Aeva, and Airspace — C++/CUDA/TensorRT
+inference. Ph.D. Université de Montréal, 2 US patents.
+
+### Now
+
+- Open to **AI Engineer / ML Engineering** roles — LLM systems, RAG, agents, evaluation
+- 📍 Santa Clara, CA
+
+### Contact
+
+📧 ethan.hanguyen@gmail.com · [LinkedIn](https://linkedin.com/in/hoanganh-nguyen) · [Speed AI](https://speedaitech.com)
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/-Go-00ADD8?logo=go&logoColor=white)
